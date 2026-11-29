@@ -62,5 +62,61 @@
 // No built-in scores: every piece, the examples included, is a folder in
 // ../groups/ (score.json + audio/), listed in ../groups/index.json. The
 // examples are in ../groups/00-examples/.
-const SOUND_DIR = '../groups/';
-const SCORES = [];
+const SOUND_DIR = '../ForeignDevice/audio/';
+// const LOOP_SOUNDS = [
+//     'demo/1', 'demo/2', 'demo/3', 'demo/4', 'demo/5',
+//     'demo/karateka', 'demo/door', 'demo/wall-thump', 'demo/cowbell-minipops', 0
+// ];
+const SCORES = [
+
+    {
+        title: 'Coffee Machine Life',
+        group: 'Foreign Device',
+        theme: "A device that doesn't exist",
+        members: ['Mark', 'Ima', 'Namiko'],
+
+        groups: 4,
+
+        sounds: {
+            switch: 'Ima Audio/Coffee-Switch.wav',
+            compartment: 'S02_Spring.wav',
+            hum: 'Ima Audio/machine-hum.wav',
+            chime: 'Ima Audio/Grandfather-Clock.wav',
+            beans: 'Ima Audio/Coffee-BeanPour.wav',
+            grinder: 'Ima Audio/CoffeeBean-Grinder.wav',
+            brew: 'Ima Audio/CoffeeMachine-Process.wav',
+            clock: 'Ima Audio/Tick-Toc.wav'
+        },
+
+        events: [
+
+            { at: '0:00', groups: "A", play: "switch", loop: false },
+
+            {
+                at: "0:05", groups: "A", play: "compartment", loop: false
+            },
+
+            { at: "0:15", groups: "B", play: "hum", fade: 5, level: 0.6 },
+
+            { at: '0:25', groups: 'C', play: 'chime', loop: false },
+
+            {
+                at: '0:50', groups: 'D', play: 'beans', loop: false
+            },
+
+            { at: '1:00', groups: 'D', play: 'grinder', loop: false },
+
+            { at: '1:15', groups: 'D', play: 'brew', loop: false },
+
+            { at: '1:20', groups: 'C', play: 'clock', level: 0.3 }
+
+        ],
+        end: '3:00'
+    }
+
+
+
+
+
+
+];
