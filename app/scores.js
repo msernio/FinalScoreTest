@@ -80,182 +80,72 @@ const SCORES = [
         sounds: {
             switch: 'ImaAudio/Coffee-Switch.wav',
             compartment: 'S02_Spring.wav',
-            hum: 'ImaAudio/CoffeeMachine-Hum.wav',
+            hum: 'ImaAudio/LowMachine-Hum.wav',
             chime: 'ImaAudio/Grandfather-Clock.wav',
             beans: 'ImaAudio/Coffee-BeanPour.wav',
             grinder: 'ImaAudio/CoffeeBean-Grinder.wav',
-            brew: 'ImaAudio/CoffeeMachine-Process.wav',
             clock: 'ImaAudio/Tick-Toc.wav'
         },
 
-        //     events: [
-
-        //         // { at: '0:00', groups: "A", play: "switch", loop: false },
-
-        //         { at: '0:00', groups: "A", play: "switch", loop: true },
-
-        //         { at: '0:10', groups: "A", stop: "switch", fade: 0.2 },
-
-        //         { at: "0:03", groups: "A", play: "compartment", loop: false },
-        //         { at: "0:06", groups: "A", play: "compartment", loop: false },
-        //         { at: "0:09", groups: "A", play: "compartment", loop: false },
-
-        //         // { at: "0:03", every: 3, count: 3, groups: "A", play: "compartment", loop: false },
-
-        //         // { at: "0:05", groups: "A", play: "compartment", loop: false },
-
-        //         { at: "0:15", groups: "B", play: "hum", fade: 5, level: 0.6 },
-
-        //         { at: '0:25', groups: 'C', play: 'chime', loop: false },
-
-        //         {
-        //             at: '0:50', groups: 'D', play: 'beans', loop: false
-        //         },
-
-        //         { at: '1:00', groups: 'D', play: 'grinder', loop: false },
-
-        //         { at: '1:15', groups: 'D', play: 'brew', loop: false },
-
-        //         { at: '1:20', groups: 'C', play: 'clock', level: 0.3 }
-
-        //     ],
-        //     end: '3:00'
-        // }
-
-
-
-
         events: [
 
-            // A — START-UP
-            // The machine is switched on for the first time.
+            // GROUP A — START-UP
 
-            {
-                at: '0:00', groups: 'A', play: 'switch',
-                loop: false, level: 0.75
-            },
+            { at: '0:00', groups: 'A', play: 'switch', loop: false, level: 0.75 },
+            { at: '0:04', groups: 'A', play: 'compartment', loop: false, level: 0.65 },
+            { at: '0:10', groups: 'A', play: 'switch', loop: false, level: 0.65 },
+            { at: '0:15', groups: 'A', play: 'compartment', loop: false, level: 0.55 },
+            { at: '0:19', groups: 'A', play: 'compartment', loop: false, level: 0.55 },
+            { at: '0:24', groups: 'A', play: 'compartment', loop: false, level: 0.45 },
 
-            {
-                at: '0:05', groups: 'A', play: 'compartment',
-                loop: false, level: 0.65
-            },
+            // GROUP B — MACHINE BODY
 
-            {
-                at: '0:12', groups: 'A', play: 'compartment',
-                loop: false, level: 0.45
-            },
+            { at: '0:04', groups: 'B', play: 'hum', fade: 15, level: 0.25, ratio: 1.0 },
 
+            // GROUP C — PASSAGE OF TIME
 
-            // B — MACHINE BODY
-            // A quiet mechanical heartbeat develops.
+            { at: '0:25', groups: 'C', play: 'chime', loop: false, level: 0.20 },
+            { at: '0:52', groups: 'C', play: 'clock', loop: true, level: 0.07 },
 
-            {
-                at: '0:04', groups: 'B', play: 'hum',
-                fade: 15, level: 0.25, ratio: 1.0
-            },
+            // GROUP D — FIRST COFFEE CYCLE
 
+            { at: '1:00', groups: 'D', play: 'beans', loop: false, level: 0.70, ratio: 1.0 },
+            { at: '1:10', groups: 'D', play: 'grinder', loop: false, level: 0.60, ratio: 1.0 },
+            { at: '1:30', groups: 'D', play: 'grinder', loop: false, level: 0.55, ratio: 1.005 },
 
-            // C — PASSAGE OF TIME
-            // The grandfather clock introduces time.
+            // GROUP C — CLOCK RETURNS
 
-            {
-                at: '0:25', groups: 'C', play: 'chime',
-                loop: false, level: 0.20
-            },
+            { at: '1:48', groups: 'C', play: 'chime', loop: false, level: 0.18 },
 
-            {
-                at: '0:52', groups: 'C', play: 'clock',
-                loop: true, level: 0.12
-            },
+            // GROUP D — SECOND COFFEE CYCLE
 
+            { at: '1:55', groups: 'D', play: 'beans', loop: false, level: 0.65, ratio: 1.005 },
+            { at: '2:05', groups: 'D', play: 'grinder', loop: false, level: 0.65, ratio: 1.005 },
 
-            // D — FIRST COFFEE PREPARATION
-            // The machine discovers its purpose.
+            // ENSEMBLE — SUBTLE MOVEMENT
 
-            {
-                at: '1:10', groups: 'D', play: 'beans',
-                loop: false, level: 0.70, ratio: 1.0
-            },
-
-            {
-                at: '1:20', groups: 'D', play: 'grinder',
-                loop: false, level: 0.60, ratio: 1.0
-            },
-
-
-            // C — THE CLOCK RETURNS
-            // An irregular reminder of passing time.
-
-            {
-                at: '1:48', groups: 'C', play: 'chime',
-                loop: false, level: 0.18
-            },
-
-
-            // D — SECOND COFFEE PREPARATION
-            // The machine begins developing a routine.
-
-            {
-                at: '1:55', groups: 'D', play: 'beans',
-                loop: false, level: 0.65, ratio: 1.005
-            },
-
-            {
-                at: '2:05', groups: 'D', play: 'grinder',
-                loop: false, level: 0.60, ratio: 1.005
-            },
-
-
-            // MOVEMENT — THE ENSEMBLE BEGINS TO DRIFT
-
-            {
-                at: '1:35', groups: 'B', ratio: 1.005,
-                glide: 20, sound: 'hum'
-            },
-
+            { at: '1:35', groups: 'B', ratio: 1.005, glide: 20, sound: 'hum' },
             { at: '1:40', spread: 1.004, glide: 30 },
 
+            // GROUP C — FINAL CLOCK APPEARANCE
 
-            // C — ANOTHER CLOCK APPEARANCE
+            { at: '2:25', groups: 'C', play: 'chime', loop: false, level: 0.18 },
 
-            {
-                at: '2:25', groups: 'C', play: 'chime',
-                loop: false, level: 0.18
-            },
+            // GROUP D — THIRD COFFEE CYCLE
 
+            { at: '2:35', groups: 'D', play: 'beans', loop: false, level: 0.60, ratio: 1.005 },
+            { at: '2:45', groups: 'D', play: 'grinder', loop: false, level: 0.55, ratio: 1.005 },
 
-            // D — FINAL COFFEE PREPARATION OF THIS SECTION
+            // END — HUM FADES OUT
 
-            {
-                at: '2:35', groups: 'D', play: 'beans',
-                loop: false, level: 0.65, ratio: 1.005
-            },
+            { at: '2:50', groups: 'B', stop: 'hum', fade: 10 },
+            { at: '2:50', groups: 'C', stop: 'clock', fade: 10 },
 
-            {
-                at: '2:45', groups: 'D', play: 'grinder',
-                loop: false, level: 0.55, ratio: 1.005
-            },
-
-
-            // TRANSITION — LEAVING THE MACHINE ALIVE
-
-            {
-                at: '2:55', groups: 'C', stop: 'clock',
-                fade: 5
-            },
-
-            {
-                at: '2:50', groups: 'B', stop: 'hum',
-                fade: 10
-            },
 
         ],
-
         end: '3:00'
+
     }
-
-
-
 
 
 
