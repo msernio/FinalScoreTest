@@ -199,6 +199,12 @@ const SCORES = [
             { at: '4:33', groups: 'C', stop: 'chime', fade: 1,},
             { at: '4:50', groups: 'C', play: 'chime', loop: false, level: 0.80, fade: 1},
             { at: '4:53', groups: 'C', stop: 'chime', fade: 1,},
+            { at: '5:45', groups: 'C', play: 'chime', loop: false, level: 0.80, fade: 1},
+            { at: '5:48', groups: 'C', stop: 'chime', fade: 1,},
+            { at: '5:48', groups: 'C', play: 'chime', loop: false, level: 0.80, fade: 1},
+            { at: '5:51', groups: 'C', stop: 'chime', fade: 1,},
+            { at: '5:52', groups: 'C', play: 'chime', loop: false, level: 0.80, fade: 1},
+            { at: '5:55', groups: 'C', stop: 'chime', fade: 1,},
 
             { at: '4:10', groups: 'B', play: 'Beep', loop: false, level: 0.60, fade: 1},
             { at: '4:15', groups: 'B', play: 'Beep', loop: false, level: 0.60, fade: 1},
@@ -216,10 +222,10 @@ const SCORES = [
             { at: '5:10', groups: 'A', play: 'Horn', loop: true, level: 0.80, ratio: 1.005 },
 
             
-            { at: '5:30', groups: 'D', play: 'Kettle', loop: false, level: 1.1, fade: 1},
-            { at: '5:30', groups: 'A', play: 'Increase2', loop: true, level: 1.3, ratio: 1.005 },
+            { at: '5:30', groups: 'D', play: 'Kettle', loop: false, level: 1.1, fade: 5},
+            { at: '5:35', groups: 'A', play: 'Increase2', loop: true, level: 1.3, ratio: 1.005},
             
-            
+            { at: '5:55', groups: 'all', stop: 'all', fade: 5 },            
 
         ],
         end: '6:00'
