@@ -84,7 +84,16 @@ const SCORES = [
             chime: 'ImaAudio/Grandfather-Clock.wav',
             beans: 'ImaAudio/Coffee-BeanPour.wav',
             grinder: 'ImaAudio/CoffeeBean-Grinder.wav',
-            clock: 'ImaAudio/Tick-Toc.wav'
+            clock: 'ImaAudio/Tick-Toc.wav',
+            Increase: 'S10_Increase.wav',
+            Mechanic: 'S06_MovingPart.wav',
+            Horn: 'S07_Horn.wav',
+            Grinder2: 'S05_Grinder.wav',
+            Beep: 'S08_Beep2.wav',
+            Increase2: 'S11_SlowIncrease.wav',
+            Kettle: 'S12_Kettle.wav',
+            Froth: 'S13_Frothing.wav'
+
         },
 
         events: [
@@ -136,14 +145,84 @@ const SCORES = [
             { at: '2:35', groups: 'D', play: 'beans', loop: false, level: 0.60, ratio: 1.005 },
             { at: '2:45', groups: 'D', play: 'grinder', loop: false, level: 0.55, ratio: 1.005 },
 
-            // END — HUM FADES OUT
+            // END — HUM FADES OUT 
 
             { at: '2:50', groups: 'B', stop: 'hum', fade: 10 },
-            { at: '2:50', groups: 'C', stop: 'clock', fade: 10 },
+            { at: '2:45', groups: 'C', stop: 'clock', fade: 10 },
 
+
+
+            // Middle Part - Mark
+
+            { at: '3:00', groups: 'D', play: 'Increase', loop: true, level: 0.60, ratio: 1.005 },
+            { at: '3:03', groups: 'A', play: 'grinder', loop: true, level: 0.60, ratio: 1.005 },
+            { at: '3:04', groups: 'B', play: 'grinder', loop: true, level: 0.65, ratio: 1.005 },   
+            { at: '3:05', groups: 'C', play: 'grinder', loop: true, level: 0.70, ratio: 1.005 },
+
+            { at: '3:11', groups: 'B', stop: 'grinder', fade: 1,},
+            { at: '3:11', groups: 'C', stop: 'grinder', fade: 1,},
+            { at: '3:11', groups: 'A', stop: 'grinder', fade: 1,},
+            { at: '3:16', groups: 'D', stop: 'Increase'},
+
+            { at: '3:12', groups: 'A', play: 'Horn', level: 0.60, ratio: 1.005 },
+
+            { at: '3:16', groups: 'D', play: 'hum', level: 0.60, ratio: 1.005 },
+
+            { at: '3:13', groups: 'A', play: 'Mechanic', loop: true, level: 0.60, ratio: 1.005 },
+            { at: '3:14', groups: 'B', play: 'Mechanic', loop: true, level: 0.60, ratio: 1.005 },
+            { at: '3:15', groups: 'C', play: 'Mechanic', loop: true, level: 0.60, ratio: 1.005 },
+
+            { at: '3:14', groups: 'D', play: 'clock', loop: true, level: 0.60, ratio: 1.050 },
+
+
+            { at: '3:30', groups: 'A', play: 'beans', loop: true, level: 0.60, ratio: 1.005 },
+            { at: '3:32', groups: 'B', play: 'beans', loop: true, level: 0.60, ratio: 1.005 },
+            { at: '3:34', groups: 'C', play: 'beans', loop: true, level: 0.60, ratio: 1.005 },
+
+
+            { at: '3:35', groups: 'B', play: 'Grinder2', loop: false, level: 0.70, ratio: 1.005 },
+            { at: '3:45', groups: 'B', play: 'Grinder2', loop: false, level: 0.70, ratio: 1.005 },
+            { at: '3:55', groups: 'B', play: 'Grinder2', loop: false, level: 0.70, ratio: 1.005 },
+            { at: '4:05', groups: 'B', play: 'Grinder2', loop: false, level: 0.70, ratio: 1.005 },
+            { at: '4:15', groups: 'B', play: 'Grinder2', loop: false, level: 0.70, ratio: 1.005 },
+
+
+            { at: '3:40', groups: 'C', play: 'chime', loop: false, level: 0.80, fade: 1},
+            { at: '3:43', groups: 'C', stop: 'chime', fade: 1,},
+            { at: '3:50', groups: 'C', play: 'chime', loop: false, level: 0.80, fade: 1},
+            { at: '3:53', groups: 'C', stop: 'chime', fade: 1,},
+            { at: '4:00', groups: 'C', play: 'chime', loop: false, level: 0.80, fade: 1},
+            { at: '4:03', groups: 'C', stop: 'chime', fade: 1,},
+            { at: '4:15', groups: 'C', play: 'chime', loop: false, level: 0.80, fade: 1},
+            { at: '4:18', groups: 'C', stop: 'chime', fade: 1,},
+            { at: '4:30', groups: 'C', play: 'chime', loop: false, level: 0.80, fade: 1},
+            { at: '4:33', groups: 'C', stop: 'chime', fade: 1,},
+            { at: '4:50', groups: 'C', play: 'chime', loop: false, level: 0.80, fade: 1},
+            { at: '4:53', groups: 'C', stop: 'chime', fade: 1,},
+
+            { at: '4:10', groups: 'B', play: 'Beep', loop: false, level: 0.60, fade: 1},
+            { at: '4:15', groups: 'B', play: 'Beep', loop: false, level: 0.60, fade: 1},
+            { at: '4:20', groups: 'B', play: 'Beep', loop: false, level: 0.60, fade: 1},
+            { at: '4:30', groups: 'B', play: 'Beep', loop: false, level: 0.60, fade: 1},
+            { at: '4:40', groups: 'B', play: 'Beep', loop: false, level: 0.60, fade: 1},
+            { at: '4:50', groups: 'B', play: 'Beep', loop: false, level: 0.60, fade: 1},
+            { at: '5:00', groups: 'B', play: 'Beep', loop: false, level: 0.60, fade: 1},
+            { at: '5:10', groups: 'B', play: 'Beep', loop: true, level: 0.60, fade: 1},
+
+            { at: '4:40', groups: 'B', play: 'Froth', loop: true, level: 0.80, fade: 1},
+            { at: '4:42', groups: 'C', play: 'Froth', loop: true, level: 0.80, fade: 1},
+            { at: '4:44', groups: 'D', play: 'Froth', loop: true, level: 0.80, fade: 1},
+
+            { at: '5:10', groups: 'A', play: 'Horn', loop: true, level: 0.80, ratio: 1.005 },
+
+            
+            { at: '5:30', groups: 'D', play: 'Kettle', loop: false, level: 1.1, fade: 1},
+            { at: '5:30', groups: 'A', play: 'Increase2', loop: true, level: 1.3, ratio: 1.005 },
+            
+            
 
         ],
-        end: '3:00'
+        end: '6:00'
 
     }
 
