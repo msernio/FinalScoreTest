@@ -23,7 +23,10 @@
     "Beep": "audio/S08_Beep2.wav",
     "Increase2": "audio/S11_SlowIncrease.wav",
     "Kettle": "audio/S12_Kettle.wav",
-    "Froth": "audio/S13_Frothing.wav"
+    "Froth": "audio/S13_Frothing.wav",
+    "ghost": "audio/S14_GhostEngine.wav",
+    "glitch": "audio/S15_Glitch.wav",
+    "crash": "audio/S16_Crash.wav"
   },
   "events": [
     {
@@ -74,7 +77,7 @@
       "play": "hum",
       "fade": 15,
       "level": 0.25,
-      "ratio": 1
+      "ratio": 1.0
     },
     {
       "at": "0: 25",
@@ -96,7 +99,7 @@
       "play": "beans",
       "loop": false,
       "level": 0.7,
-      "ratio": 1
+      "ratio": 1.0
     },
     {
       "at": "1: 10",
@@ -104,7 +107,7 @@
       "play": "grinder",
       "loop": false,
       "level": 0.6,
-      "ratio": 1
+      "ratio": 1.0
     },
     {
       "at": "1: 30",
@@ -595,218 +598,311 @@
       "fade": 5
     },
     {
-      "at": "6:02",
+      "at": "6:00",
+      "groups": "A",
+      "play": "glitch",
+      "loop": true,
+      "level": 0.55,
+      "ratio": 1.01,
+      "fade": 0.5
+    },
+    {
+      "at": "6:00.5",
+      "groups": "B",
+      "play": "glitch",
+      "loop": true,
+      "level": 0.5,
+      "ratio": 1.01,
+      "fade": 0.5
+    },
+    {
+      "at": "6:01",
+      "groups": "C",
+      "play": "glitch",
+      "loop": true,
+      "level": 0.5,
+      "ratio": 1.01,
+      "fade": 0.5
+    },
+    {
+      "at": "6:01.5",
+      "groups": "D",
+      "play": "glitch",
+      "loop": true,
+      "level": 0.5,
+      "ratio": 1.01,
+      "fade": 0.5
+    },
+    {
+      "at": "6:00",
+      "groups": "B",
+      "play": "Beep",
+      "loop": true,
+      "level": 0.45,
+      "ratio": 1.03,
+      "fade": 0.5
+    },
+    {
+      "at": "6:00",
       "groups": "D",
       "play": "Horn",
       "loop": true,
-      "level": 0.6,
-      "ratio": 1,
-      "fade": 0.3
+      "level": 0.5,
+      "ratio": 1.0,
+      "fade": 0.5
     },
     {
-      "at": "6:04",
-      "spread": 0.97,
-      "glide": 40
-    },
-    {
-      "at": "6:30",
-      "groups": "D",
-      "stop": "Horn",
-      "fade": 12
-    },
-    {
-      "at": "6:10",
+      "at": "6:02",
       "groups": "C",
       "play": "Froth",
       "loop": true,
-      "level": 0.35,
-      "fade": 8
+      "level": 0.45,
+      "fade": 1
     },
     {
-      "at": "6:40",
-      "groups": "C",
-      "stop": "Froth",
-      "fade": 15
+      "at": "6:03",
+      "groups": "A",
+      "play": "Increase2",
+      "loop": true,
+      "level": 0.6,
+      "ratio": 1.0,
+      "fade": 1
+    },
+    {
+      "at": "6:05",
+      "groups": "A",
+      "play": "ghost",
+      "loop": true,
+      "level": 0.4,
+      "ratio": 1.0,
+      "fade": 6
+    },
+    {
+      "at": "6:10",
+      "spread": 1.03,
+      "glide": 25
     },
     {
       "at": "6:15",
       "groups": "B",
-      "play": "grinder",
+      "ratio": 1.06,
+      "glide": 20
+    },
+    {
+      "at": "6:39.8",
+      "groups": "all",
+      "stop": "all",
+      "fade": 0.15
+    },
+    {
+      "at": "6:40",
+      "groups": "ABCD",
+      "play": "crash",
+      "loop": false,
+      "level": 1.0,
+      "ratio": 1.0
+    },
+    {
+      "at": "6:40",
+      "spread": 0.96,
+      "glide": 10
+    },
+    {
+      "at": "6:50",
+      "groups": "D",
+      "play": "ghost",
       "loop": true,
-      "level": 0.3,
+      "level": 0.5,
       "ratio": 0.99,
-      "fade": 6
-    },
-    {
-      "at": "6:20",
-      "groups": "B",
-      "ratio": 0.97,
-      "glide": 25
-    },
-    {
-      "at": "6:42",
-      "groups": "B",
-      "stop": "grinder",
       "fade": 8
     },
     {
-      "at": "6:46",
+      "at": "6:54",
+      "groups": "B",
+      "play": "ghost",
+      "loop": true,
+      "level": 0.35,
+      "ratio": 1.0,
+      "fade": 10
+    },
+    {
+      "at": "6:52",
+      "groups": "C",
+      "play": "Froth",
+      "loop": true,
+      "level": 0.25,
+      "fade": 6
+    },
+    {
+      "at": "7:20",
+      "groups": "C",
+      "stop": "Froth",
+      "fade": 10
+    },
+    {
+      "at": "7:00",
       "groups": "A",
       "play": "switch",
       "loop": false,
       "level": 0.8
     },
     {
-      "at": "6:47",
+      "at": "7:01",
       "groups": "A",
-      "play": "Increase",
-      "loop": false,
-      "level": 0.55,
-      "ratio": 1,
-      "fade": 0.05
-    },
-    {
-      "at": "6:51",
-      "groups": "A",
-      "stop": "Increase",
-      "fade": 0.4
-    },
-    {
-      "at": "6:58",
-      "groups": "B",
-      "play": "switch",
-      "loop": false,
-      "level": 0.8
-    },
-    {
-      "at": "6:59",
-      "groups": "B",
       "play": "Increase",
       "loop": false,
       "level": 0.5,
-      "ratio": 1,
+      "ratio": 1.0,
       "fade": 0.05
     },
     {
-      "at": "7:02",
-      "groups": "B",
+      "at": "7:04",
+      "groups": "A",
       "stop": "Increase",
       "fade": 0.4
-    },
-    {
-      "at": "7:09",
-      "groups": "C",
-      "play": "switch",
-      "loop": false,
-      "level": 0.8
-    },
-    {
-      "at": "7:10",
-      "groups": "C",
-      "play": "Increase",
-      "loop": false,
-      "level": 0.45,
-      "ratio": 1,
-      "fade": 0.05
     },
     {
       "at": "7:12",
       "groups": "C",
-      "stop": "Increase",
-      "fade": 0.3
-    },
-    {
-      "at": "7:18",
-      "groups": "D",
       "play": "switch",
       "loop": false,
       "level": 0.8
     },
     {
-      "at": "7:19",
-      "groups": "D",
+      "at": "7:13",
+      "groups": "C",
+      "play": "Increase",
+      "loop": false,
+      "level": 0.45,
+      "ratio": 1.0,
+      "fade": 0.05
+    },
+    {
+      "at": "7:15",
+      "groups": "C",
+      "stop": "Increase",
+      "fade": 0.3
+    },
+    {
+      "at": "7:22",
+      "groups": "A",
+      "play": "switch",
+      "loop": false,
+      "level": 0.8
+    },
+    {
+      "at": "7:23",
+      "groups": "A",
       "play": "Increase",
       "loop": false,
       "level": 0.4,
-      "ratio": 1,
+      "ratio": 1.0,
       "fade": 0.05
     },
     {
-      "at": "7:20",
-      "groups": "D",
-      "stop": "Increase",
-      "fade": 0.3
-    },
-    {
-      "at": "7:26",
-      "groups": "A",
-      "play": "switch",
-      "loop": false,
-      "level": 0.8
-    },
-    {
-      "at": "7:27",
-      "groups": "A",
-      "play": "Increase",
-      "loop": false,
-      "level": 0.35,
-      "ratio": 1,
-      "fade": 0.05
-    },
-    {
-      "at": "7:27.5",
+      "at": "7:23.8",
       "groups": "A",
       "stop": "Increase",
       "fade": 0.2
     },
     {
-      "at": "7:34",
+      "at": "7:07",
+      "groups": "B",
+      "play": "glitch",
+      "loop": false,
+      "level": 0.4,
+      "ratio": 1.0
+    },
+    {
+      "at": "7:07.8",
+      "groups": "B",
+      "stop": "glitch",
+      "fade": 0.1
+    },
+    {
+      "at": "7:18",
+      "groups": "D",
+      "play": "glitch",
+      "loop": false,
+      "level": 0.4,
+      "ratio": 1.0
+    },
+    {
+      "at": "7:18.5",
+      "groups": "D",
+      "stop": "glitch",
+      "fade": 0.1
+    },
+    {
+      "at": "7:28",
+      "groups": "C",
+      "play": "glitch",
+      "loop": false,
+      "level": 0.4,
+      "ratio": 1.0
+    },
+    {
+      "at": "7:29.2",
+      "groups": "C",
+      "stop": "glitch",
+      "fade": 0.1
+    },
+    {
+      "at": "7:36",
+      "groups": "A",
+      "play": "glitch",
+      "loop": false,
+      "level": 0.4,
+      "ratio": 1.0
+    },
+    {
+      "at": "7:36.4",
+      "groups": "A",
+      "stop": "glitch",
+      "fade": 0.1
+    },
+    {
+      "at": "7:05",
+      "groups": "B",
+      "play": "Beep",
+      "loop": true,
+      "level": 0.2,
+      "ratio": 0.97,
+      "fade": 2
+    },
+    {
+      "at": "7:40",
+      "groups": "B",
+      "stop": "Beep",
+      "fade": 6
+    },
+    {
+      "at": "7:31",
       "groups": "A",
       "play": "switch",
       "loop": false,
       "level": 0.7
     },
     {
-      "at": "7:34.5",
+      "at": "7:31.4",
       "groups": "B",
       "play": "switch",
       "loop": false,
       "level": 0.7
     },
     {
-      "at": "7:35",
+      "at": "7:31.8",
       "groups": "C",
       "play": "switch",
       "loop": false,
       "level": 0.7
     },
     {
-      "at": "7:35.5",
+      "at": "7:32.2",
       "groups": "D",
       "play": "switch",
       "loop": false,
       "level": 0.7
-    },
-    {
-      "at": "6:50",
-      "groups": "B",
-      "play": "Beep",
-      "loop": true,
-      "level": 0.3,
-      "ratio": 1.02,
-      "fade": 3
-    },
-    {
-      "at": "7:20",
-      "groups": "B",
-      "ratio": 0.96,
-      "glide": 25
-    },
-    {
-      "at": "7:40",
-      "groups": "B",
-      "stop": "Beep",
-      "fade": 10
     },
     {
       "at": "7:46",
@@ -823,7 +919,7 @@
       "play": "clock",
       "loop": true,
       "level": 0.3,
-      "ratio": 1,
+      "ratio": 1.0,
       "fade": 4
     },
     {
@@ -835,8 +931,14 @@
     },
     {
       "at": "8:00",
-      "spread": 0.95,
+      "spread": 0.94,
       "glide": 30
+    },
+    {
+      "at": "8:00",
+      "groups": "B",
+      "stop": "ghost",
+      "fade": 15
     },
     {
       "at": "8:05",
@@ -846,6 +948,12 @@
       "level": 0.4,
       "ratio": 0.99,
       "fade": 10
+    },
+    {
+      "at": "8:15",
+      "groups": "D",
+      "stop": "ghost",
+      "fade": 15
     },
     {
       "at": "8:20",
@@ -892,6 +1000,20 @@
       "play": "compartment",
       "loop": false,
       "level": 0.35
+    },
+    {
+      "at": "8:43",
+      "groups": "C",
+      "play": "glitch",
+      "loop": false,
+      "level": 0.3,
+      "ratio": 1.0
+    },
+    {
+      "at": "8:43.3",
+      "groups": "C",
+      "stop": "glitch",
+      "fade": 0.1
     },
     {
       "at": "8:46",
@@ -990,69 +1112,74 @@
   },
   "effectEvents": [
     {
-      "at": "6:01",
-      "groups": "D",
+      "at": "6:00",
+      "groups": "B",
       "set": "delay.feedback",
-      "to": 0.55
+      "to": 0.6
     },
     {
-      "at": "6:01",
-      "groups": "D",
+      "at": "6:00",
+      "groups": "B",
       "set": "delay.mix",
       "to": 0.35
     },
     {
-      "at": "6:05",
-      "set": "reverb.mix",
-      "to": 0.2,
-      "glide": 20
-    },
-    {
-      "at": "6:06",
+      "at": "6:00",
       "groups": "D",
-      "set": "lowpass.frequency",
-      "to": 700,
-      "glide": 30
+      "set": "delay.feedback",
+      "to": 0.5
     },
     {
-      "at": "6:08",
+      "at": "6:00",
+      "groups": "D",
+      "set": "delay.mix",
+      "to": 0.25
+    },
+    {
+      "at": "6:20",
+      "groups": "AC",
+      "set": "delay.feedback",
+      "to": 0.5
+    },
+    {
+      "at": "6:20",
+      "groups": "AC",
+      "set": "delay.mix",
+      "to": 0.3,
+      "glide": 15
+    },
+    {
+      "at": "6:40",
+      "set": "reverb.mix",
+      "to": 0.35
+    },
+    {
+      "at": "6:50",
       "groups": "C",
       "set": "lowpass.frequency",
-      "to": 500,
+      "to": 600,
       "glide": 2
     },
     {
-      "at": "7:04",
+      "at": "6:50",
+      "groups": "D",
+      "set": "lowpass.frequency",
+      "to": 1800,
+      "glide": 20
+    },
+    {
+      "at": "7:05",
+      "groups": "B",
+      "set": "lowpass.frequency",
+      "to": 2000,
+      "glide": 30
+    },
+    {
+      "at": "7:10",
       "groups": "C",
       "set": "lowpass.frequency",
       "to": 6000,
-      "glide": 3
-    },
-    {
-      "at": "7:14",
-      "groups": "D",
-      "set": "lowpass.frequency",
-      "to": 5000,
-      "glide": 3
-    },
-    {
-      "at": "6:48",
-      "groups": "B",
-      "set": "delay.feedback",
-      "to": 0.7
-    },
-    {
-      "at": "6:48",
-      "groups": "B",
-      "set": "delay.mix",
-      "to": 0.45
-    },
-    {
-      "at": "7:25",
-      "groups": "B",
-      "set": "lowpass.frequency",
-      "to": 1500,
-      "glide": 20
+      "glide": 2
     },
     {
       "at": "7:45",
@@ -1077,18 +1204,6 @@
       "groups": "C",
       "set": "delay.mix",
       "to": 0.4
-    },
-    {
-      "at": "7:45",
-      "groups": "AD",
-      "set": "delay.feedback",
-      "to": 0.5
-    },
-    {
-      "at": "7:45",
-      "groups": "AD",
-      "set": "delay.mix",
-      "to": 0.25
     },
     {
       "at": "8:44",
