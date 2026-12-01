@@ -92,7 +92,10 @@ const SCORES = [
             Beep: 'S08_Beep2.wav',
             Increase2: 'S11_SlowIncrease.wav',
             Kettle: 'S12_Kettle.wav',
-            Froth: 'S13_Frothing.wav'
+            Froth: 'S13_Frothing.wav',
+            ghost: 'S14_GhostEngine.wav',
+            glitch: 'S15_Glitch.wav',
+            crash: 'S16_Crash.wav'
 
         },
 
@@ -227,82 +230,72 @@ const SCORES = [
             
             { at: '5:55', groups: 'all', stop: 'all', fade: 5 },            
 
-            // ═══════════════════════════════════════════════════════════════
-            // NAMIKO — BREAKDOWN (6:00–9:00)
-            // The start-up played backwards: the machine falls apart and
-            // Ima's opening sounds come back in reverse order, ending on the
-            // same switch that starts the piece.
-            // Effects (see `effects` / `effectEvents` below) stay off until 6:00.
-            // ═══════════════════════════════════════════════════════════════
 
-            // AFTERSHOCK — the siren comes back alone and dies
-            { at: '6:02', groups: 'D', play: 'Horn', loop: true, level: 0.6, ratio: 1.0, fade: 0.3 },
-            { at: '6:04', spread: 0.97, glide: 40 },                      // the room sags lower in pitch
-            { at: '6:30', groups: 'D', stop: 'Horn', fade: 12 },
+            // Last Part - Namiko
 
-            // steam leaking: the blender, muffled
-            { at: '6:10', groups: 'C', play: 'Froth', loop: true, level: 0.35, fade: 8 },
-            { at: '6:40', groups: 'C', stop: 'Froth', fade: 15 },
-
-            // leftover grinding, sliding out of sync
-            { at: '6:15', groups: 'B', play: 'grinder', loop: true, level: 0.3, ratio: 0.99, fade: 6 },
-            { at: '6:20', groups: 'B', ratio: 0.97, glide: 25 },
-            { at: '6:42', groups: 'B', stop: 'grinder', fade: 8 },
-
-            // TRYING TO RESTART — switch, engine, cut out; shorter each time, round the room
-            { at: '6:46',   groups: 'A', play: 'switch', loop: false, level: 0.8 },
-            { at: '6:47',   groups: 'A', play: 'Increase', loop: false, level: 0.55, ratio: 1.0, fade: 0.05 },
-            { at: '6:51',   groups: 'A', stop: 'Increase', fade: 0.4 },
-            { at: '6:58',   groups: 'B', play: 'switch', loop: false, level: 0.8 },
-            { at: '6:59',   groups: 'B', play: 'Increase', loop: false, level: 0.5, ratio: 1.0, fade: 0.05 },
-            { at: '7:02',   groups: 'B', stop: 'Increase', fade: 0.4 },
-            { at: '7:09',   groups: 'C', play: 'switch', loop: false, level: 0.8 },
-            { at: '7:10',   groups: 'C', play: 'Increase', loop: false, level: 0.45, ratio: 1.0, fade: 0.05 },
-            { at: '7:12',   groups: 'C', stop: 'Increase', fade: 0.3 },
-            { at: '7:18',   groups: 'D', play: 'switch', loop: false, level: 0.8 },
-            { at: '7:19',   groups: 'D', play: 'Increase', loop: false, level: 0.4, ratio: 1.0, fade: 0.05 },
-            { at: '7:20',   groups: 'D', stop: 'Increase', fade: 0.3 },
-            { at: '7:26',   groups: 'A', play: 'switch', loop: false, level: 0.8 },
-            { at: '7:27',   groups: 'A', play: 'Increase', loop: false, level: 0.35, ratio: 1.0, fade: 0.05 },
-            { at: '7:27.5', groups: 'A', stop: 'Increase', fade: 0.2 },  // a cough
-
-            // switches flicked around the room, nothing happens
-            { at: '7:34',   groups: 'A', play: 'switch', loop: false, level: 0.7 },
-            { at: '7:34.5', groups: 'B', play: 'switch', loop: false, level: 0.7 },
-            { at: '7:35',   groups: 'C', play: 'switch', loop: false, level: 0.7 },
-            { at: '7:35.5', groups: 'D', play: 'switch', loop: false, level: 0.7 },
-
-            // alarm beeps, smeared by echo, drooping
-            { at: '6:50', groups: 'B', play: 'Beep', loop: true, level: 0.3, ratio: 1.02, fade: 3 },
-            { at: '7:20', groups: 'B', ratio: 0.96, glide: 25 },
-            { at: '7:40', groups: 'B', stop: 'Beep', fade: 10 },
-
-            // REWIND — Ima's opening comes back in reverse: clock, bell, hum…
+            { at: '6:00', groups: 'A', play: 'glitch', loop: true, level: 0.55, ratio: 1.01, fade: 0.5 },
+            { at: '6:00.5', groups: 'B', play: 'glitch', loop: true, level: 0.5, ratio: 1.01, fade: 0.5 },
+            { at: '6:01', groups: 'C', play: 'glitch', loop: true, level: 0.5, ratio: 1.01, fade: 0.5 },
+            { at: '6:01.5', groups: 'D', play: 'glitch', loop: true, level: 0.5, ratio: 1.01, fade: 0.5 },
+            { at: '6:00', groups: 'B', play: 'Beep', loop: true, level: 0.45, ratio: 1.03, fade: 0.5 },
+            { at: '6:00', groups: 'D', play: 'Horn', loop: true, level: 0.5, ratio: 1.0, fade: 0.5 },
+            { at: '6:02', groups: 'C', play: 'Froth', loop: true, level: 0.45, fade: 1 },
+            { at: '6:03', groups: 'A', play: 'Increase2', loop: true, level: 0.6, ratio: 1.0, fade: 1 },
+            { at: '6:05', groups: 'A', play: 'ghost', loop: true, level: 0.4, ratio: 1.0, fade: 6 },
+            { at: '6:10', spread: 1.03, glide: 25 },
+            { at: '6:15', groups: 'B', ratio: 1.06, glide: 20 },
+            { at: '6:39.8', groups: 'all', stop: 'all', fade: 0.15 },
+            { at: '6:40', groups: 'ABCD', play: 'crash', loop: false, level: 1.0, ratio: 1.0 },
+            { at: '6:40', spread: 0.96, glide: 10 },
+            { at: '6:50', groups: 'D', play: 'ghost', loop: true, level: 0.5, ratio: 0.99, fade: 8 },
+            { at: '6:54', groups: 'B', play: 'ghost', loop: true, level: 0.35, ratio: 1.0, fade: 10 },
+            { at: '6:52', groups: 'C', play: 'Froth', loop: true, level: 0.25, fade: 6 },
+            { at: '7:20', groups: 'C', stop: 'Froth', fade: 10 },
+            { at: '7:00', groups: 'A', play: 'switch', loop: false, level: 0.8 },
+            { at: '7:01', groups: 'A', play: 'Increase', loop: false, level: 0.5, ratio: 1.0, fade: 0.05 },
+            { at: '7:04', groups: 'A', stop: 'Increase', fade: 0.4 },
+            { at: '7:12', groups: 'C', play: 'switch', loop: false, level: 0.8 },
+            { at: '7:13', groups: 'C', play: 'Increase', loop: false, level: 0.45, ratio: 1.0, fade: 0.05 },
+            { at: '7:15', groups: 'C', stop: 'Increase', fade: 0.3 },
+            { at: '7:22', groups: 'A', play: 'switch', loop: false, level: 0.8 },
+            { at: '7:23', groups: 'A', play: 'Increase', loop: false, level: 0.4, ratio: 1.0, fade: 0.05 },
+            { at: '7:23.8', groups: 'A', stop: 'Increase', fade: 0.2 },
+            { at: '7:07', groups: 'B', play: 'glitch', loop: false, level: 0.4, ratio: 1.0 },
+            { at: '7:07.8', groups: 'B', stop: 'glitch', fade: 0.1 },
+            { at: '7:18', groups: 'D', play: 'glitch', loop: false, level: 0.4, ratio: 1.0 },
+            { at: '7:18.5', groups: 'D', stop: 'glitch', fade: 0.1 },
+            { at: '7:28', groups: 'C', play: 'glitch', loop: false, level: 0.4, ratio: 1.0 },
+            { at: '7:29.2', groups: 'C', stop: 'glitch', fade: 0.1 },
+            { at: '7:36', groups: 'A', play: 'glitch', loop: false, level: 0.4, ratio: 1.0 },
+            { at: '7:36.4', groups: 'A', stop: 'glitch', fade: 0.1 },
+            { at: '7:05', groups: 'B', play: 'Beep', loop: true, level: 0.2, ratio: 0.97, fade: 2 },
+            { at: '7:40', groups: 'B', stop: 'Beep', fade: 6 },
+            { at: '7:31', groups: 'A', play: 'switch', loop: false, level: 0.7 },
+            { at: '7:31.4', groups: 'B', play: 'switch', loop: false, level: 0.7 },
+            { at: '7:31.8', groups: 'C', play: 'switch', loop: false, level: 0.7 },
+            { at: '7:32.2', groups: 'D', play: 'switch', loop: false, level: 0.7 },
             { at: '7:46', groups: 'D', play: 'clock', loop: true, level: 0.35, ratio: 0.98, fade: 4 },
             { at: '7:52', groups: 'A', play: 'clock', loop: true, level: 0.3, ratio: 1.0, fade: 4 },
             { at: '7:58', groups: 'C', play: 'chime', loop: false, level: 0.5 },
-            { at: '8:00', spread: 0.95, glide: 30 },                      // sinking further
+            { at: '8:00', spread: 0.94, glide: 30 },
+            { at: '8:00', groups: 'B', stop: 'ghost', fade: 15 },
             { at: '8:05', groups: 'B', play: 'hum', loop: true, level: 0.4, ratio: 0.99, fade: 10 },
+            { at: '8:15', groups: 'D', stop: 'ghost', fade: 15 },
             { at: '8:20', groups: 'A', stop: 'clock', fade: 10 },
             { at: '8:20', groups: 'D', stop: 'clock', fade: 15 },
             { at: '8:30', groups: 'B', stop: 'hum', fade: 15 },
-
-            // OFF — …springs drop out one by one…
             { at: '8:28', groups: 'B', play: 'compartment', loop: false, level: 0.5 },
             { at: '8:33', groups: 'D', play: 'compartment', loop: false, level: 0.45 },
             { at: '8:37', groups: 'C', play: 'compartment', loop: false, level: 0.4 },
             { at: '8:40', groups: 'A', play: 'compartment', loop: false, level: 0.35 },
-
-            // …and the switch that opened the piece turns it off. Dry, close.
+            { at: '8:43', groups: 'C', play: 'glitch', loop: false, level: 0.3, ratio: 1.0 },
+            { at: '8:43.3', groups: 'C', stop: 'glitch', fade: 0.1 },
             { at: '8:46', groups: 'A', play: 'switch', loop: false, level: 0.85 },
             { at: '8:47', groups: 'BCD', stop: 'all', fade: 5 },
             { at: '8:52', groups: 'A', stop: 'all', fade: 3 },
 
         ],
 
-        // NAMIKO — effects for the breakdown. Every group gets the same chain,
-        // fully off (filter wide open, echo and reverb at 0) so 0:00–6:00
-        // sounds exactly as before. They only change from 6:00, in effectEvents.
         effects: {
             A: [{ type: 'lowpass', frequency: 20000, q: 0.7 },
                 { type: 'delay', time: 0.31, feedback: 0, mix: 0 },
@@ -319,29 +312,21 @@ const SCORES = [
         },
 
         effectEvents: [
-            // aftershock: the siren echoes and gets muffled, the steam starts muffled
-            { at: '6:01', groups: 'D', set: 'delay.feedback', to: 0.55 },
-            { at: '6:01', groups: 'D', set: 'delay.mix', to: 0.35 },
-            { at: '6:05', set: 'reverb.mix', to: 0.2, glide: 20 },
-            { at: '6:06', groups: 'D', set: 'lowpass.frequency', to: 700, glide: 30 },
-            { at: '6:08', groups: 'C', set: 'lowpass.frequency', to: 500, glide: 2 },
-
-            // restarts: open C and D back up so the engines read
-            { at: '7:04', groups: 'C', set: 'lowpass.frequency', to: 6000, glide: 3 },
-            { at: '7:14', groups: 'D', set: 'lowpass.frequency', to: 5000, glide: 3 },
-            { at: '6:48', groups: 'B', set: 'delay.feedback', to: 0.7 },
-            { at: '6:48', groups: 'B', set: 'delay.mix', to: 0.45 },
-            { at: '7:25', groups: 'B', set: 'lowpass.frequency', to: 1500, glide: 20 },
-
-            // rewind: everything washes out and gets far away
+            { at: '6:00', groups: 'B', set: 'delay.feedback', to: 0.6 },
+            { at: '6:00', groups: 'B', set: 'delay.mix', to: 0.35 },
+            { at: '6:00', groups: 'D', set: 'delay.feedback', to: 0.5 },
+            { at: '6:00', groups: 'D', set: 'delay.mix', to: 0.25 },
+            { at: '6:20', groups: 'AC', set: 'delay.feedback', to: 0.5 },
+            { at: '6:20', groups: 'AC', set: 'delay.mix', to: 0.3, glide: 15 },
+            { at: '6:40', set: 'reverb.mix', to: 0.35 },
+            { at: '6:50', groups: 'C', set: 'lowpass.frequency', to: 600, glide: 2 },
+            { at: '6:50', groups: 'D', set: 'lowpass.frequency', to: 1800, glide: 20 },
+            { at: '7:05', groups: 'B', set: 'lowpass.frequency', to: 2000, glide: 30 },
+            { at: '7:10', groups: 'C', set: 'lowpass.frequency', to: 6000, glide: 2 },
             { at: '7:45', set: 'reverb.mix', to: 0.45, glide: 30 },
             { at: '7:45', set: 'lowpass.frequency', to: 2500, glide: 30 },
             { at: '7:45', groups: 'C', set: 'delay.feedback', to: 0.75 },
             { at: '7:45', groups: 'C', set: 'delay.mix', to: 0.4 },
-            { at: '7:45', groups: 'AD', set: 'delay.feedback', to: 0.5 },
-            { at: '7:45', groups: 'AD', set: 'delay.mix', to: 0.25 },
-
-            // off: A goes completely dry for the last switch
             { at: '8:44', groups: 'A', set: 'lowpass.frequency', to: 20000 },
             { at: '8:44', groups: 'A', set: 'delay.mix', to: 0 },
             { at: '8:44', groups: 'A', set: 'reverb.mix', to: 0 },
