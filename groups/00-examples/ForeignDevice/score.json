@@ -657,7 +657,8 @@
       "play": "Froth",
       "loop": true,
       "level": 0.45,
-      "fade": 1
+      "fade": 1,
+      "ratio": 1.01
     },
     {
       "at": "6:03",
@@ -687,6 +688,142 @@
       "groups": "B",
       "ratio": 1.06,
       "glide": 20
+    },
+    {
+      "at": "6:04",
+      "groups": "C",
+      "play": "beans",
+      "loop": false,
+      "level": 0.2,
+      "ratio": 1.25
+    },
+    {
+      "at": "6:04.5",
+      "groups": "C",
+      "stop": "beans",
+      "fade": 0.15
+    },
+    {
+      "at": "6:08",
+      "groups": "A",
+      "play": "compartment",
+      "loop": false,
+      "level": 0.25,
+      "ratio": 1.3
+    },
+    {
+      "at": "6:12",
+      "groups": "D",
+      "play": "chime",
+      "loop": false,
+      "level": 0.18,
+      "ratio": 1.3
+    },
+    {
+      "at": "6:12.6",
+      "groups": "D",
+      "stop": "chime",
+      "fade": 0.15
+    },
+    {
+      "at": "6:16",
+      "groups": "B",
+      "play": "switch",
+      "loop": false,
+      "level": 0.3,
+      "ratio": 1.2
+    },
+    {
+      "at": "6:19",
+      "groups": "C",
+      "play": "Horn",
+      "loop": false,
+      "level": 0.15,
+      "ratio": 1.25
+    },
+    {
+      "at": "6:19.4",
+      "groups": "C",
+      "stop": "Horn",
+      "fade": 0.15
+    },
+    {
+      "at": "6:23",
+      "groups": "A",
+      "play": "Beep",
+      "loop": false,
+      "level": 0.18,
+      "ratio": 1.2
+    },
+    {
+      "at": "6:23.3",
+      "groups": "A",
+      "stop": "Beep",
+      "fade": 0.15
+    },
+    {
+      "at": "6:26",
+      "groups": "D",
+      "play": "clock",
+      "loop": false,
+      "level": 0.25,
+      "ratio": 1.3
+    },
+    {
+      "at": "6:27.2",
+      "groups": "D",
+      "stop": "clock",
+      "fade": 0.15
+    },
+    {
+      "at": "6:30",
+      "groups": "B",
+      "play": "Mechanic",
+      "loop": false,
+      "level": 0.2,
+      "ratio": 1.2
+    },
+    {
+      "at": "6:30.7",
+      "groups": "B",
+      "stop": "Mechanic",
+      "fade": 0.15
+    },
+    {
+      "at": "6:33",
+      "groups": "C",
+      "play": "compartment",
+      "loop": false,
+      "level": 0.22,
+      "ratio": 1.25
+    },
+    {
+      "at": "6:36",
+      "groups": "A",
+      "play": "beans",
+      "loop": false,
+      "level": 0.2,
+      "ratio": 1.3
+    },
+    {
+      "at": "6:36.5",
+      "groups": "A",
+      "stop": "beans",
+      "fade": 0.15
+    },
+    {
+      "at": "6:38",
+      "groups": "D",
+      "play": "Grinder2",
+      "loop": false,
+      "level": 0.2,
+      "ratio": 1.2
+    },
+    {
+      "at": "6:38.6",
+      "groups": "D",
+      "stop": "Grinder2",
+      "fade": 0.15
     },
     {
       "at": "6:39.8",
@@ -731,7 +868,8 @@
       "play": "Froth",
       "loop": true,
       "level": 0.25,
-      "fade": 6
+      "fade": 6,
+      "ratio": 1
     },
     {
       "at": "7:20",
@@ -744,7 +882,8 @@
       "groups": "A",
       "play": "switch",
       "loop": false,
-      "level": 0.8
+      "level": 0.8,
+      "ratio": 1
     },
     {
       "at": "7:01",
@@ -766,7 +905,8 @@
       "groups": "C",
       "play": "switch",
       "loop": false,
-      "level": 0.8
+      "level": 0.8,
+      "ratio": 1
     },
     {
       "at": "7:13",
@@ -788,7 +928,8 @@
       "groups": "A",
       "play": "switch",
       "loop": false,
-      "level": 0.8
+      "level": 0.8,
+      "ratio": 1
     },
     {
       "at": "7:23",
@@ -881,28 +1022,32 @@
       "groups": "A",
       "play": "switch",
       "loop": false,
-      "level": 0.7
+      "level": 0.7,
+      "ratio": 1
     },
     {
       "at": "7:31.4",
       "groups": "B",
       "play": "switch",
       "loop": false,
-      "level": 0.7
+      "level": 0.7,
+      "ratio": 1
     },
     {
       "at": "7:31.8",
       "groups": "C",
       "play": "switch",
       "loop": false,
-      "level": 0.7
+      "level": 0.7,
+      "ratio": 1
     },
     {
       "at": "7:32.2",
       "groups": "D",
       "play": "switch",
       "loop": false,
-      "level": 0.7
+      "level": 0.7,
+      "ratio": 1
     },
     {
       "at": "7:46",
@@ -927,7 +1072,8 @@
       "groups": "C",
       "play": "chime",
       "loop": false,
-      "level": 0.5
+      "level": 0.5,
+      "ratio": 1
     },
     {
       "at": "8:00",
@@ -978,28 +1124,32 @@
       "groups": "B",
       "play": "compartment",
       "loop": false,
-      "level": 0.5
+      "level": 0.5,
+      "ratio": 0.99
     },
     {
       "at": "8:33",
       "groups": "D",
       "play": "compartment",
       "loop": false,
-      "level": 0.45
+      "level": 0.45,
+      "ratio": 0.98
     },
     {
       "at": "8:37",
       "groups": "C",
       "play": "compartment",
       "loop": false,
-      "level": 0.4
+      "level": 0.4,
+      "ratio": 1
     },
     {
       "at": "8:40",
       "groups": "A",
       "play": "compartment",
       "loop": false,
-      "level": 0.35
+      "level": 0.35,
+      "ratio": 1
     },
     {
       "at": "8:43",
@@ -1020,7 +1170,8 @@
       "groups": "A",
       "play": "switch",
       "loop": false,
-      "level": 0.85
+      "level": 0.85,
+      "ratio": 1
     },
     {
       "at": "8:47",
